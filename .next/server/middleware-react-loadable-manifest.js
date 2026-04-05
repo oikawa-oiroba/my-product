@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"app/page.tsx -> ./components/TodoApp\":{\"id\":\"app/page.tsx -> ./components/TodoApp\",\"files\":[\"static/chunks/_app-pages-browser_app_components_TodoApp_tsx.js\"]}}"
